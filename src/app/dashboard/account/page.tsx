@@ -9,5 +9,7 @@ export default function AccountPage() {
       <h1 className="text-3xl font-bold font-headline">Settings</h1>
       <ProfileTab />
     </div>
+
+//     it looks good now.
   );
 }
